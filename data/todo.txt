@@ -1,0 +1,5 @@
+Learn about Local Assistant skills
+Understand function call format
+Practice file discovery
+Improve read and summarize skills
+Master write draft functionality
